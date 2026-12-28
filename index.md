@@ -26,6 +26,7 @@ IMAS - CONICET
 
 ### Articles
 
+- María Gabriela Armentano, Adnrea Ceretani, Mauricio Mendiluce and Sebastián Oriolo, *Modeling, analysis, and simulation of indoor radon transport under different ventilation strategies*, preprint (2026).[arXiv](https://arxiv.org/pdf/2612.38433)
 - María Gabriela Armentano and Mauricio Mendiluce, *A posteriori error analysis Navier-Stokes equations with non smooth data*, preprint (2026). [arXiv](https://arxiv.org/pdf/2607.13014v1)
 - María Gabriela Armentano, Andrea Ceretani, Mauricio Mendiluce and Sebastián Oriolo, *Indoor radon concentration: Mathematical model and numerical simulation.*, MACI. Vol 10, 588-591 (2025). [Link](https://drive.google.com/file/d/1h_ZoH3l_Xi-8XBHfPOwQ7ZQ3m3hv6xFX/view)
 - María Gabriela Armentano and Mauricio Mendiluce, *Finite element approximation of the stationary Navier-Stokes problem with non-smooth data*, preprint (2025). [arXiv](https://arxiv.org/pdf/2509.16461)
@@ -38,6 +39,7 @@ IMAS - CONICET
 
 ### Conferences
 
+- Análisis a posteriori del error para las ecuaciones estacionarias de Navier–Stokes con dato de Dirichlet poco regular. UMA 2026 - Annual reunion of the Argentine Mathematical Union, Mar del Plata, Argentina. September 2026.
 - Finite element approximation of the stationary Navier–Stokes problem with non-smooth Dirichlet data: a priori and a posteriori error analysis. Mixed Local and Nonlocal Operators: Analytical, Numerical and Probabilistic Perspectives, Buenos Aires, Argentina. Nov 2025.
 - Indoor radon concentration: Mathematical model and numerical simulation. X Congress of Applied, Computational and Industrial Mathematics, Córdoba, Argentina. May 2025.
 - Aproximación por elementos finitos del problema de Navier-Stokes estacionario con dato de borde no suave. UMA 2024 - Annual reunion of the Argentine Mathematical Union, Catamarca, Argentina. September 2024.
